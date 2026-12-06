@@ -45,7 +45,8 @@ export const getDoctorById = async (req, res) => {
 // [POST] /api/doctors - Thêm mới bác sĩ
 export const createDoctor = async (req, res) => {
   const db = await readData();
-  const { fullName, specialty, phone, email, notes } = req.body;
+  // Sửa 'notes' thành 'bio' và bổ sung thêm 'experience' để khớp với Frontend
+  const { fullName, specialty, phone, email, bio, experience } = req.body;
 
   if (!fullName || !specialty) {
     return res.status(400).json({ message: 'Vui lòng cung cấp đầy đủ Tên và Chuyên khoa!' });
@@ -61,7 +62,8 @@ export const createDoctor = async (req, res) => {
     specialty,
     phone: phone || '',
     email: email || '',
-    notes: notes || ''
+    bio: bio || '',               // Lưu ghi chú
+    experience: experience || ''  // Lưu kinh nghiệm công tác
   };
 
   db.doctors.push(newDoctor);

@@ -4,48 +4,76 @@
       "id": "NV_001",
       "username": "admin",
       "password": "123",
-      "fullName": "Admin",
+      "fullName": "Quản trị viên Hệ thống",
       "role": "Admin"
     },
     {
       "id": "NV_002",
       "username": "letan",
       "password": "123",
-      "fullName": "Nguyễn Thị Lễ Tân",
+      "fullName": "Nguyễn Thị Lan",
       "role": "Receptionist"
     },
     {
       "id": "NV_003",
-      "username": "bacsi1",
+      "username": "bacsi",
       "password": "123",
-      "fullName": "BS. Trần Quốc Tuấn",
-      "role": "Doctor"
+      "fullName": "BS. Nguyễn Thế Minh",
+      "role": "Doctor",
+      "doctorId": "BS_001"
     },
     {
       "id": "NV_004",
       "username": "bacsi2",
       "password": "123",
-      "fullName": "Nguyễn Bác Sĩ",
-      "role": "Doctor"
+      "fullName": "GS.TS. Hoàng Văn Nam",
+      "role": "Doctor",
+      "doctorId": "BS_003"
     },
     {
       "id": "NV_005",
-      "username": "test1",
-      "password": "123456",
-      "fullName": "abc",
-      "role": "Receptionist"
+      "username": "ktv",
+      "password": "123",
+      "fullName": "Trần Quang Huy",
+      "role": "Technician"
+    },
+    {
+      "id": "PT_001",
+      "username": "benhnhan",
+      "password": "123",
+      "fullName": "Nguyễn Văn An",
+      "role": "Patient",
+      "patientId": "BN_001"
+    },
+    {
+      "id": "PT_002",
+      "username": "benhnhan2",
+      "password": "123",
+      "fullName": "Lê Thị Bình",
+      "role": "Patient",
+      "patientId": "BN_002"
+    },
+    {
+      "id": "PT_003",
+      "username": "benhnhantest",
+      "password": "123",
+      "fullName": "Nguyen B",
+      "role": "Patient",
+      "patientId": "BN_008"
     }
   ],
   "patients": [
     {
       "id": "BN_001",
-      "fullName": "Nguyễn Văn An",
+      "fullName": "Nguyễn Văn Ann",
       "dob": "1989-06-30",
       "gender": "Nam",
       "phone": "0324598421",
       "address": "Số 12 Chùa Bộc, Đống Đa, Hà Nội",
       "allergies": "Penicillin",
-      "medicalHistory": "Huyết áp cao, Tiểu đường tuýp 2"
+      "medicalHistory": "Tăng huyết áp độ 1, Tiểu đường tuýp 2",
+      "bhytNumber": "DN4010123456789",
+      "bhytRate": 80
     },
     {
       "id": "BN_002",
@@ -53,9 +81,11 @@
       "dob": "1985-08-20",
       "gender": "Nữ",
       "phone": "0912345678",
-      "address": "Khu đô thị Linh Đàm, Hoàng Mai, Hà Nội",
+      "address": "KĐT Linh Đàm, Hoàng Mai, Hà Nội",
       "allergies": "Không có",
-      "medicalHistory": "Viêm loét dạ dày mãn tính, Đã phẫu thuật nội soi năm 2021"
+      "medicalHistory": "Viêm loét dạ dày mạn tính, đã phẫu thuật nội soi năm 2021",
+      "bhytNumber": "",
+      "bhytRate": 0
     },
     {
       "id": "BN_003",
@@ -65,7 +95,9 @@
       "phone": "0987654321",
       "address": "Số 45 Nguyễn Trãi, Thanh Xuân, Hà Nội",
       "allergies": "Hải sản (Tôm, Cua), Đậu phộng",
-      "medicalHistory": "Hen suyễn từ nhỏ"
+      "medicalHistory": "Hen phế quản từ nhỏ",
+      "bhytNumber": "SV4010987654321",
+      "bhytRate": 80
     },
     {
       "id": "BN_004",
@@ -73,9 +105,11 @@
       "dob": "1992-03-25",
       "gender": "Nam",
       "phone": "0933445566",
-      "address": "Số 88 Cầu Giấy, Quận Cầu Giấy, Hà Nội",
-      "allergies": "",
-      "medicalHistory": "Khỏe mạnh, không có bệnh nền"
+      "address": "Số 88 Cầu Giấy, Cầu Giấy, Hà Nội",
+      "allergies": "Không có",
+      "medicalHistory": "Khỏe mạnh, không có bệnh nền",
+      "bhytNumber": "",
+      "bhytRate": 0
     },
     {
       "id": "BN_005",
@@ -85,25 +119,57 @@
       "phone": "0977889900",
       "address": "Số 102 Giải Phóng, Hai Bà Trưng, Hà Nội",
       "allergies": "Phấn hoa, Bụi mịn",
-      "medicalHistory": "Viêm mũi dị ứng, Rối loạn tiền đình nhẹ"
+      "medicalHistory": "Viêm mũi dị ứng, rối loạn tiền đình nhẹ",
+      "bhytNumber": "TE1010555666777",
+      "bhytRate": 95
     },
     {
       "id": "BN_006",
-      "fullName": "Trần Bình Prime",
-      "dob": "2026-10-01",
+      "fullName": "Đỗ Đức Mạnh",
+      "dob": "1964-11-05",
       "gender": "Nam",
-      "phone": "012381247982",
-      "address": "123 ha noi",
-      "allergies": "",
-      "medicalHistory": ""
+      "phone": "0945112233",
+      "address": "Số 27 Kim Mã, Ba Đình, Hà Nội",
+      "allergies": "Aspirin",
+      "medicalHistory": "Bệnh mạch vành ổn định, rối loạn lipid máu",
+      "bhytNumber": "HT2010333444555",
+      "bhytRate": 100
     },
     {
       "id": "BN_007",
-      "fullName": "Trần Bình Prime2",
-      "dob": "2027-01-13",
+      "fullName": "Vũ Ngọc Diệp",
+      "dob": "2018-04-12",
+      "gender": "Nữ",
+      "phone": "0966778899",
+      "address": "Số 19 Ngọc Lâm, Long Biên, Hà Nội",
+      "allergies": "Không có",
+      "medicalHistory": "Hay bị viêm đường hô hấp trên khi giao mùa",
+      "bhytNumber": "TE1010888999000",
+      "bhytRate": 80
+    },
+    {
+      "id": "BN_008",
+      "fullName": "Nguyen B",
+      "dob": "1987-12-22",
       "gender": "Nam",
-      "phone": "1",
-      "address": "Chưa cập nhật"
+      "phone": "0982274768",
+      "address": "Số 12 Chùa Bộc, Đống Đa, Hà Nội",
+      "allergies": "",
+      "medicalHistory": "",
+      "bhytNumber": "",
+      "bhytRate": 0
+    },
+    {
+      "id": "BN_009",
+      "fullName": "àà",
+      "dob": "",
+      "gender": "Nam",
+      "phone": "081682345",
+      "address": "Chưa cập nhật",
+      "allergies": "",
+      "medicalHistory": "",
+      "bhytNumber": "",
+      "bhytRate": 0
     }
   ],
   "doctors": [
@@ -111,251 +177,338 @@
       "id": "BS_001",
       "fullName": "Nguyễn Thế Minh",
       "specialty": "Nội tổng quát",
+      "departmentId": "DEPT_001",
       "phone": "0901234567",
       "email": "dr.minh@smartclinic.com",
       "experience": "Thạc sĩ - 8 năm kinh nghiệm",
-      "bio": "Khám chữa bệnh nội khoa tổng quát, tim mạch và tiểu đường. Trực ca sáng Thứ Hai, Tư, Sáu 67."
+      "bio": "Khám chữa bệnh nội khoa tổng quát, tim mạch và tiểu đường. Trực ca sáng Thứ Hai, Tư, Sáu."
     },
     {
       "id": "BS_002",
       "fullName": "Trần Thị Bình",
       "specialty": "Tai - Mũi - Họng",
+      "departmentId": "DEPT_001",
       "phone": "0912345678",
-      "email": "dr.b@smartclinic.com",
+      "email": "dr.binh@smartclinic.com",
       "experience": "Tiến sĩ - 20 năm kinh nghiệm",
       "bio": "Chuyên nội soi và điều trị các bệnh lý tai mũi họng người lớn và trẻ em."
     },
     {
       "id": "BS_003",
-      "fullName": "GS.TS. Hoàng Văn Nam",
+      "fullName": "Hoàng Văn Nam",
       "specialty": "Nội tổng quát",
+      "departmentId": "DEPT_001",
       "phone": "0918234567",
       "email": "gs.nam@smartclinic.com",
       "experience": "Giáo sư - Tiến sĩ - 25 năm kinh nghiệm",
-      "bio": "Chuyên gia đầu ngành về tim mạch, huyết áp và các bệnh lý chuyển hóa. Lịch khám: Thứ Hai và Thứ Năm hằng tuần."
+      "bio": "Chuyên gia đầu ngành về tim mạch, huyết áp và các bệnh lý chuyển hóa."
     },
     {
       "id": "BS_004",
-      "fullName": "ThS.BS. Lê Hoàng Long",
+      "fullName": "Lê Hoàng Long",
       "specialty": "Ngoại khoa",
+      "departmentId": "DEPT_002",
       "phone": "0987654321",
       "email": "dr.long@smartclinic.com",
-      "experience": "Thạc sĩ - Bác sĩ phẫu thuật chính - 12 năm kinh nghiệm",
+      "experience": "Thạc sĩ - 12 năm kinh nghiệm",
       "bio": "Chuyên phẫu thuật nội soi tiêu hóa, ổ bụng và xử lý các ca chấn thương cấp cứu."
     },
     {
       "id": "BS_005",
-      "fullName": "BSCKII. Nguyễn Thị Mai Anh",
+      "fullName": "Nguyễn Thị Mai Anh",
       "specialty": "Sản phụ khoa",
+      "departmentId": "DEPT_004",
       "phone": "0932112233",
       "email": "dr.maianh@smartclinic.com",
       "experience": "Bác sĩ CKII - 15 năm kinh nghiệm",
-      "bio": "Khám thai định kỳ, tầm soát dị thai sớm và điều trị các bệnh lý phụ khoa chuyên sâu."
+      "bio": "Khám thai định kỳ, tầm soát sớm và điều trị các bệnh lý phụ khoa chuyên sâu."
     },
     {
       "id": "BS_006",
-      "fullName": "TS.BS. Phạm Minh Tuấn",
+      "fullName": "Phạm Minh Tuấn",
       "specialty": "Răng - Hàm - Mặt",
+      "departmentId": "DEPT_002",
       "phone": "0977889900",
       "email": "dr.tuan@smartclinic.com",
-      "experience": "Tiến sĩ - Chuyên gia Răng Hàm Mặt - 14 năm kinh nghiệm",
-      "bio": "Chuyên niềng răng thẩm mỹ, cấy ghép Implant và tiểu phẫu răng khôn không đau."
+      "experience": "Tiến sĩ - 14 năm kinh nghiệm",
+      "bio": "Chuyên niềng răng thẩm mỹ, cấy ghép Implant và tiểu phẫu răng khôn."
     },
     {
       "id": "BS_007",
-      "fullName": "BS. Vũ Thu Hằng",
+      "fullName": "Vũ Thu Hằng",
       "specialty": "Nhi khoa",
+      "departmentId": "DEPT_003",
       "phone": "0905667788",
       "email": "dr.hang@smartclinic.com",
       "experience": "Bác sĩ Nội trú Nhi - 9 năm kinh nghiệm",
-      "bio": "Tận tâm chăm sóc sức khỏe trẻ em, tư vấn dinh dưỡng, tiêm chủng và điều trị các bệnh hô hấp nhi."
+      "bio": "Chăm sóc sức khỏe trẻ em, tư vấn dinh dưỡng và điều trị bệnh hô hấp nhi."
     },
     {
       "id": "BS_008",
-      "fullName": "ThS.BS. Đặng Minh Quân",
-      "specialty": "Tai - Mũi - Họng",
-      "phone": "0912998877",
-      "email": "dr.quan@smartclinic.com",
-      "experience": "Thạc sĩ - 10 năm kinh nghiệm",
-      "bio": "Chuyên nội soi tai mũi họng, nạo VA, cắt Amiđan bằng sóng cao tần Plasma không đau."
-    },
-    {
-      "id": "BS_009",
-      "fullName": "BSCKI. Ngô Thanh Vân",
+      "fullName": "Ngô Thanh Vân",
       "specialty": "Da liễu",
+      "departmentId": "DEPT_001",
       "phone": "0963445566",
       "email": "dr.van@smartclinic.com",
-      "experience": "Bác sĩ CKI Thẩm mỹ da liễu - 7 năm kinh nghiệm",
-      "bio": "Điều trị mụn trứng cá chuyên sâu, sẹo rỗ bằng công nghệ Laser CO2 Fractional và trẻ hóa da."
-    },
-    {
-      "id": "BS_010",
-      "fullName": "PGS.TS. Bùi Quốc Bảo",
-      "specialty": "Nội tổng quát",
-      "phone": "0944112233",
-      "email": "pgs.bao@smartclinic.com",
-      "experience": "Phó Giáo sư - Tiến sĩ - 20 năm kinh nghiệm",
-      "bio": "Nguyên trưởng khoa Nội tổng hợp bệnh viện lớn. Chuyên điều trị các bệnh lý mạn tính người cao tuổi."
-    },
-    {
-      "id": "BS_011",
-      "fullName": "Trần Bình",
-      "specialty": "Nội tổng quát",
-      "phone": "123",
-      "email": "123@gmail.com"
+      "experience": "Bác sĩ CKI - 7 năm kinh nghiệm",
+      "bio": "Điều trị mụn trứng cá chuyên sâu, viêm da cơ địa và thẩm mỹ da liễu."
     }
   ],
   "appointments": [
     {
-      "id": "1",
+      "id": "LH_261202_001",
       "patientId": "BN_001",
       "patientName": "Nguyễn Văn An",
       "patientGender": "Nam",
-      "doctorId": "3",
-      "doctorName": "GS.TS. Hoàng Văn Nam",
-      "date": "2026-10-20",
+      "doctorId": "BS_003",
+      "doctorName": "Hoàng Văn Nam",
+      "date": "2026-12-02",
       "time": "08:30",
       "status": "Completed",
-      "reason": "Khám định kỳ, kiểm tra huyết áp và tiểu đường",
-      "notes": "Bệnh nhân đã lấy thuốc.",
+      "reason": "Khám định kỳ, kiểm tra huyết áp và đường huyết",
+      "notes": "Huyết áp ổn định, tiếp tục duy trì thuốc và tái khám sau 30 ngày.",
+      "vitals": {
+        "bloodPressure": "130/85",
+        "temperature": 36.6,
+        "heartRate": 76,
+        "weight": 68
+      },
       "prescription": [
         {
           "medicineId": "MED_001",
           "medicineName": "Paracetamol 500mg",
-          "quantity": 20,
-          "dosage": "Sáng 1 viên, tối 1 viên sau ăn"
+          "unit": "Viên",
+          "price": 2000,
+          "quantity": 10,
+          "dosage": "Uống 1 viên khi đau đầu hoặc sốt"
         },
         {
           "medicineId": "MED_004",
           "medicineName": "Omeprazol 20mg",
-          "quantity": 10,
-          "dosage": "Sáng 1 viên trước khi ăn 30 phút"
-        }
-      ]
-    },
-    {
-      "id": "2",
-      "patientId": "BN_002",
-      "patientName": "Trần Thị Mai",
-      "patientGender": "Nữ",
-      "doctorId": "4",
-      "doctorName": "BS.CKII Phạm Thị Hương",
-      "date": "2026-10-26",
-      "time": "09:00",
-      "status": "Scheduled",
-      "reason": "Đau dạ dày, ợ chua nhiều",
-      "notes": "Đau dạ dày, ợ chua nhiều",
-      "prescription": []
-    },
-    {
-      "id": "3",
-      "patientId": "BN_003",
-      "patientName": "Lê Văn Cường",
-      "patientGender": "Nam",
-      "doctorId": "3",
-      "doctorName": "GS.TS. Hoàng Văn Nam",
-      "date": "2026-10-25",
-      "time": "14:00",
-      "status": "Completed",
-      "reason": "Sốt cao liên tục, ho có đờm",
-      "notes": "Viêm họng cấp, cần theo dõi thêm",
-      "prescription": [
-        {
-          "medicineId": "MED_002",
-          "medicineName": "Amoxicillin 500mg",
-          "quantity": 14,
-          "dosage": "Sáng 1 viên, tối 1 viên sau ăn"
-        },
-        {
-          "medicineId": "MED_001",
-          "medicineName": "Paracetamol 500mg",
-          "quantity": 10,
-          "dosage": "Uống 1 viên khi sốt trên 38.5 độ"
-        }
-      ]
-    },
-    {
-      "id": "4",
-      "patientId": "BN_004",
-      "patientName": "Phạm Văn Dũng",
-      "patientGender": "Nam",
-      "doctorId": "5",
-      "doctorName": "ThS.BS Trần Văn Lực",
-      "date": "2026-10-27",
-      "time": "10:30",
-      "status": "Completed",
-      "reason": "Kiểm tra lại vết thương ngoài da",
-      "notes": "Kiểm tra lại vết thương ngoài da",
-      "prescription": [
-        {
-          "medicineId": "MED_005",
-          "medicineName": "Oresol 245",
-          "unit": "Gói",
-          "price": 5000,
-          "quantity": 2,
-          "dosage": "2 sáng"
-        },
-        {
-          "medicineId": "MED_006",
-          "medicineName": "Vitamin C 500mg",
           "unit": "Viên",
-          "price": 1500,
-          "quantity": 1,
-          "dosage": "1 sáng"
+          "price": 4000,
+          "quantity": 14,
+          "dosage": "Sáng 1 viên trước ăn 30 phút"
         }
       ]
     },
     {
-      "id": "LH_261031_001",
-      "patientId": "BN_001",
-      "patientName": "Nguyễn Văn An",
-      "patientGender": "Nam",
+      "id": "LH_261203_001",
+      "patientId": "BN_002",
+      "patientName": "Lê Thị Bình",
+      "patientGender": "Nữ",
       "doctorId": "BS_001",
       "doctorName": "Nguyễn Thế Minh",
-      "date": "2026-10-31",
-      "time": "08:30",
+      "date": "2026-12-03",
+      "time": "09:30",
       "status": "Completed",
-      "reason": "",
-      "notes": "",
+      "reason": "Đau thượng vị, ợ chua về đêm",
+      "notes": "Viêm niêm mạc dạ dày nhẹ, kiêng đồ cay nóng và cà phê.",
+      "vitals": {
+        "bloodPressure": "115/75",
+        "temperature": 36.7,
+        "heartRate": 72,
+        "weight": 54
+      },
       "prescription": [
         {
           "medicineId": "MED_004",
           "medicineName": "Omeprazol 20mg",
           "unit": "Viên",
           "price": 4000,
-          "quantity": 1,
-          "dosage": "1 sáng"
+          "quantity": 20,
+          "dosage": "Sáng 1 viên, tối 1 viên trước ăn"
         },
         {
           "medicineId": "MED_005",
           "medicineName": "Oresol 245",
           "unit": "Gói",
           "price": 5000,
-          "quantity": 2,
-          "dosage": "1 sáng 1 tối"
+          "quantity": 5,
+          "dosage": "Pha 1 gói với 200ml nước khi mệt"
         }
       ]
     },
     {
-      "id": "LH_261030_001",
+      "id": "LH_261204_001",
+      "patientId": "BN_003",
+      "patientName": "Trần Minh Châu",
+      "patientGender": "Nữ",
+      "doctorId": "BS_002",
+      "doctorName": "Trần Thị Bình",
+      "date": "2026-12-04",
+      "time": "14:00",
+      "status": "Completed",
+      "reason": "Sốt nhẹ, đau họng và ho có đờm 3 ngày",
+      "notes": "Viêm họng cấp, uống đủ nước ấm và theo dõi cơn khó thở.",
+      "vitals": {
+        "bloodPressure": "110/70",
+        "temperature": 37.8,
+        "heartRate": 86,
+        "weight": 50
+      },
+      "prescription": [
+        {
+          "medicineId": "MED_002",
+          "medicineName": "Amoxicillin 500mg",
+          "unit": "Viên",
+          "price": 3500,
+          "quantity": 14,
+          "dosage": "Sáng 1 viên, tối 1 viên sau ăn"
+        },
+        {
+          "medicineId": "MED_001",
+          "medicineName": "Paracetamol 500mg",
+          "unit": "Viên",
+          "price": 2000,
+          "quantity": 10,
+          "dosage": "Uống 1 viên khi sốt trên 38.5 độ"
+        }
+      ]
+    },
+    {
+      "id": "LH_261205_001",
       "patientId": "BN_005",
       "patientName": "Hoàng Mai Anh",
       "patientGender": "Nữ",
-      "doctorId": "BS_011",
-      "doctorName": "Trần Bình",
-      "date": "2026-10-30",
-      "time": "10:00",
+      "doctorId": "BS_002",
+      "doctorName": "Trần Thị Bình",
+      "date": "2026-12-05",
+      "time": "08:30",
       "status": "Completed",
-      "reason": "ok ok ok",
-      "notes": "",
+      "reason": "Nghẹt mũi kéo dài, hắt hơi liên tục buổi sáng",
+      "notes": "Viêm mũi dị ứng theo mùa, rửa mũi nước muối sinh lý hằng ngày.",
+      "vitals": {
+        "bloodPressure": "112/72",
+        "temperature": 36.5,
+        "heartRate": 74,
+        "weight": 48
+      },
       "prescription": [
+        {
+          "medicineId": "MED_003",
+          "medicineName": "Loratadin 10mg",
+          "unit": "Viên",
+          "price": 1500,
+          "quantity": 10,
+          "dosage": "Tối 1 viên sau ăn"
+        },
         {
           "medicineId": "MED_006",
           "medicineName": "Vitamin C 500mg",
           "unit": "Viên",
           "price": 1500,
-          "quantity": 2,
-          "dosage": "1 sáng 1 tối"
+          "quantity": 20,
+          "dosage": "Sáng 1 viên sau ăn"
+        }
+      ]
+    },
+    {
+      "id": "LH_261205_002",
+      "patientId": "BN_006",
+      "patientName": "Đỗ Đức Mạnh",
+      "patientGender": "Nam",
+      "doctorId": "BS_003",
+      "doctorName": "Hoàng Văn Nam",
+      "date": "2026-12-05",
+      "time": "10:00",
+      "status": "Confirmed",
+      "reason": "Tức ngực nhẹ khi đi bộ nhanh, cần đo điện tâm đồ",
+      "notes": "Đã chỉ định xét nghiệm máu và điện tâm đồ, chờ kết quả CLS.",
+      "vitals": {
+        "bloodPressure": "145/90",
+        "temperature": 36.6,
+        "heartRate": 88,
+        "weight": 71
+      },
+      "prescription": []
+    },
+    {
+      "id": "LH_261205_003",
+      "patientId": "BN_007",
+      "patientName": "Vũ Ngọc Diệp",
+      "patientGender": "Nữ",
+      "doctorId": "BS_007",
+      "doctorName": "Vũ Thu Hằng",
+      "date": "2026-12-05",
+      "time": "15:30",
+      "status": "Scheduled",
+      "reason": "Ho khan về đêm, ăn kém 2 ngày nay",
+      "notes": "",
+      "vitals": {
+        "bloodPressure": "95/60",
+        "temperature": 37.2,
+        "heartRate": 98,
+        "weight": 24
+      },
+      "prescription": []
+    },
+    {
+      "id": "LH_261206_001",
+      "patientId": "BN_001",
+      "patientName": "Nguyễn Văn An",
+      "patientGender": "Nam",
+      "doctorId": "BS_001",
+      "doctorName": "Nguyễn Thế Minh",
+      "date": "2026-12-06",
+      "time": "09:00",
+      "status": "Completed",
+      "reason": "Tái khám đo đường huyết lúc đói",
+      "notes": "",
+      "vitals": null,
+      "prescription": []
+    },
+    {
+      "id": "LH_261206_002",
+      "patientId": "BN_004",
+      "patientName": "Phạm Gia Huy",
+      "patientGender": "Nam",
+      "doctorId": "BS_004",
+      "doctorName": "Lê Hoàng Long",
+      "date": "2026-12-06",
+      "time": "10:30",
+      "status": "Confirmed",
+      "reason": "Kiểm tra lại vết khâu phần mềm cẳng tay",
+      "notes": "",
+      "vitals": null,
+      "prescription": []
+    },
+    {
+      "id": "LH_261205_004",
+      "patientId": "BN_001",
+      "patientName": "Nguyễn Văn An",
+      "patientGender": "Nam",
+      "doctorId": "BS_003",
+      "doctorName": "Hoàng Văn Nam",
+      "date": "2026-12-05",
+      "time": "09:00",
+      "status": "Cancelled",
+      "reason": "",
+      "notes": "",
+      "vitals": null,
+      "prescription": []
+    },
+    {
+      "id": "LH_261206_003",
+      "patientId": "BN_001",
+      "patientName": "Nguyễn Văn Ann",
+      "patientGender": "Nam",
+      "doctorId": "BS_005",
+      "doctorName": "Nguyễn Thị Mai Anh",
+      "date": "2026-12-06",
+      "time": "08:30",
+      "status": "Scheduled",
+      "reason": "",
+      "notes": "",
+      "vitals": null,
+      "prescription": [
+        {
+          "medicineId": "MED_003",
+          "medicineName": "Loratadin 10mg",
+          "unit": "Viên",
+          "price": 1500,
+          "quantity": 1,
+          "dosage": "1 v"
         },
         {
           "medicineId": "MED_001",
@@ -363,7 +516,7 @@
           "unit": "Viên",
           "price": 2000,
           "quantity": 1,
-          "dosage": "1 sáng"
+          "dosage": "1 v"
         }
       ]
     }
@@ -374,76 +527,568 @@
       "name": "Paracetamol 500mg",
       "unit": "Viên",
       "price": 2000,
-      "category": "Giảm đau, hạ sốt"
+      "category": "Giảm đau, hạ sốt",
+      "stock": 420,
+      "minStock": 100,
+      "batchNumber": "LOT-2601A",
+      "expiryDate": "2027-08-30"
     },
     {
       "id": "MED_002",
       "name": "Amoxicillin 500mg",
       "unit": "Viên",
       "price": 3500,
-      "category": "Kháng sinh"
+      "category": "Kháng sinh",
+      "stock": 260,
+      "minStock": 80,
+      "batchNumber": "LOT-2603B",
+      "expiryDate": "2027-05-15"
     },
     {
       "id": "MED_003",
       "name": "Loratadin 10mg",
       "unit": "Viên",
       "price": 1500,
-      "category": "Kháng histamin (Dị ứng)"
+      "category": "Kháng histamin (Dị ứng)",
+      "stock": 30,
+      "minStock": 50,
+      "batchNumber": "LOT-2602C",
+      "expiryDate": "2027-03-20"
     },
     {
       "id": "MED_004",
       "name": "Omeprazol 20mg",
       "unit": "Viên",
       "price": 4000,
-      "category": "Dạ dày"
+      "category": "Dạ dày",
+      "stock": 190,
+      "minStock": 60,
+      "batchNumber": "LOT-2512D",
+      "expiryDate": "2026-12-25"
     },
     {
       "id": "MED_005",
-      "name": "Oresol",
+      "name": "Oresol 245",
       "unit": "Gói",
       "price": 5000,
-      "category": "Bù nước và điện giải"
+      "category": "Bù nước và điện giải",
+      "stock": 190,
+      "minStock": 40,
+      "batchNumber": "LOT-2604E",
+      "expiryDate": "2027-11-10"
+    },
+    {
+      "id": "MED_006",
+      "name": "Vitamin C 500mg",
+      "unit": "Viên",
+      "price": 1500,
+      "category": "Tăng đề kháng",
+      "stock": 290,
+      "minStock": 80,
+      "batchNumber": "LOT-2605F",
+      "expiryDate": "2028-01-15"
+    },
+    {
+      "id": "MED_007",
+      "name": "Cefuroxim 500mg",
+      "unit": "Viên",
+      "price": 8000,
+      "category": "Kháng sinh",
+      "stock": 12,
+      "minStock": 40,
+      "batchNumber": "LOT-2606G",
+      "expiryDate": "2027-09-01"
+    }
+  ],
+  "stockLogs": [
+    {
+      "id": "LOG_001",
+      "medicineId": "MED_001",
+      "medicineName": "Paracetamol 500mg",
+      "type": "IN",
+      "quantity": 500,
+      "note": "Nhập lô đầu kỳ tháng 12",
+      "createdBy": "Quản trị viên Hệ thống",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "LOG_002",
+      "medicineId": "MED_004",
+      "medicineName": "Omeprazol 20mg",
+      "type": "OUT",
+      "quantity": 14,
+      "note": "Xuất theo đơn ca khám LH_261202_001",
+      "createdBy": "Nguyễn Thị Lan",
+      "createdAt": "2026-12-02T09:15:00.000Z"
+    },
+    {
+      "id": "LOG_003",
+      "medicineId": "MED_005",
+      "medicineName": "Oresol 245",
+      "type": "IN",
+      "quantity": 50,
+      "note": "gg",
+      "createdBy": "admin",
+      "createdAt": "2026-12-05T18:16:34.862Z"
+    },
+    {
+      "id": "LOG_004",
+      "medicineId": "MED_003",
+      "medicineName": "Loratadin 10mg",
+      "type": "OUT",
+      "quantity": 10,
+      "note": "Xuất theo đơn ca khám LH_261205_001",
+      "createdBy": "Quản trị viên Hệ thống",
+      "createdAt": "2026-12-05T18:18:13.621Z"
+    },
+    {
+      "id": "LOG_005",
+      "medicineId": "MED_006",
+      "medicineName": "Vitamin C 500mg",
+      "type": "OUT",
+      "quantity": 20,
+      "note": "Xuất theo đơn ca khám LH_261205_001",
+      "createdBy": "Quản trị viên Hệ thống",
+      "createdAt": "2026-12-05T18:18:13.621Z"
+    },
+    {
+      "id": "LOG_006",
+      "medicineId": "MED_003",
+      "medicineName": "Loratadin 10mg",
+      "type": "IN",
+      "quantity": 22,
+      "note": "hạn C",
+      "createdBy": "admin",
+      "createdAt": "2026-12-05T18:24:33.953Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "DV_001",
+      "name": "Xét nghiệm công thức máu tổng quát",
+      "category": "Xét nghiệm",
+      "price": 120000
+    },
+    {
+      "id": "DV_002",
+      "name": "Xét nghiệm đường huyết & mỡ máu",
+      "category": "Xét nghiệm",
+      "price": 150000
+    },
+    {
+      "id": "DV_003",
+      "name": "Siêu âm ổ bụng tổng quát",
+      "category": "Chẩn đoán hình ảnh",
+      "price": 180000
+    },
+    {
+      "id": "DV_004",
+      "name": "Chụp X-quang tim phổi thẳng",
+      "category": "Chẩn đoán hình ảnh",
+      "price": 160000
+    },
+    {
+      "id": "DV_005",
+      "name": "Đo điện tâm đồ (ECG)",
+      "category": "Thăm dò chức năng",
+      "price": 100000
+    }
+  ],
+  "labOrders": [
+    {
+      "id": "CLS_001",
+      "appointmentId": "LH_261202_001",
+      "patientId": "BN_001",
+      "patientName": "Nguyễn Văn An",
+      "doctorName": "Hoàng Văn Nam",
+      "serviceId": "DV_002",
+      "serviceName": "Xét nghiệm đường huyết & mỡ máu",
+      "price": 150000,
+      "status": "Completed",
+      "result": "Glucose đói: 6.4 mmol/L; Cholesterol TP: 5.1 mmol/L",
+      "conclusion": "Đường huyết kiểm soát tốt, mỡ máu ở ngưỡng giới hạn.",
+      "isAbnormal": false,
+      "createdAt": "2026-12-02T08:40:00.000Z",
+      "completedAt": "2026-12-02T09:05:00.000Z"
+    },
+    {
+      "id": "CLS_002",
+      "appointmentId": "LH_261205_002",
+      "patientId": "BN_006",
+      "patientName": "Đỗ Đức Mạnh",
+      "doctorName": "Hoàng Văn Nam",
+      "serviceId": "DV_005",
+      "serviceName": "Đo điện tâm đồ (ECG)",
+      "price": 100000,
+      "status": "Completed",
+      "result": "bat thuong",
+      "conclusion": "",
+      "isAbnormal": true,
+      "createdAt": "2026-12-05T10:15:00.000Z",
+      "completedAt": "2026-12-06T06:44:13.005Z",
+      "technicianName": "admin"
+    },
+    {
+      "id": "LAB_001",
+      "appointmentId": "LH_261206_001",
+      "patientId": "BN_001",
+      "patientName": "Nguyễn Văn An",
+      "doctorId": "BS_001",
+      "doctorName": "Nguyễn Thế Minh",
+      "serviceId": "CLS_001",
+      "serviceName": "Tổng phân tích tế bào máu ngoại vi (CBC)",
+      "category": "Xét nghiệm máu",
+      "price": 120000,
+      "normalRange": "WBC: 4.0–10.0 G/L | RBC: 4.0–5.5 T/L | HGB: 120–160 g/L",
+      "note": "Lấy máu lúc đói",
+      "status": "Completed",
+      "result": "WBC: 13.5 G/L (Tăng)",
+      "conclusion": "Theo dõi viêm nhiễm",
+      "isAbnormal": true,
+      "technicianName": "ktv",
+      "createdAt": "2026-12-06T07:21:56.674Z",
+      "completedAt": "2026-12-06T07:29:03.681Z"
+    }
+  ],
+  "admissions": [
+    {
+      "id": "ADM_001",
+      "patientId": "BN_006",
+      "patientName": "Đỗ Đức Mạnh",
+      "doctorId": "BS_003",
+      "doctorName": "Hoàng Văn Nam",
+      "departmentId": "DEPT_001",
+      "bedId": "BED_101",
+      "bedCode": "N201-G1",
+      "pricePerDay": 450000,
+      "admittedAt": "2026-12-03T14:00:00.000Z",
+      "dischargedAt": null,
+      "diagnosis": "Theo dõi cơn đau thắt ngực ổn định, tăng huyết áp",
+      "status": "Admitted",
+      "dailyLogs": [
+        {
+          "date": "2026-12-04",
+          "bloodPressure": "140/85",
+          "temperature": 36.6,
+          "heartRate": 82,
+          "note": "Bệnh nhân tỉnh táo, đỡ tức ngực, duy trì thuốc hạ áp."
+        },
+        {
+          "date": "2026-12-05",
+          "bloodPressure": "135/80",
+          "temperature": 36.5,
+          "heartRate": 78,
+          "note": "Sinh hiệu ổn định, chờ kết quả điện tâm đồ kiểm tra lại."
+        }
+      ]
+    },
+    {
+      "id": "ADM_002",
+      "patientId": "BN_001",
+      "patientName": "Nguyễn Văn Ann",
+      "patientPhone": "0324598421",
+      "appointmentId": "LH_261206_001",
+      "doctorName": "Nguyễn Thế Minh",
+      "departmentId": "DEPT_NOI",
+      "departmentName": "Phòng lưu bệnh nội",
+      "bedId": "BED_201A",
+      "bedCode": "G-201A",
+      "room": "Phòng 201",
+      "bedType": "Giường thường",
+      "dailyPrice": 300000,
+      "diagnosis": "Tái khám đo đường huyết lúc đói",
+      "admissionNote": "acx",
+      "status": "Active",
+      "admittedAt": "2026-12-06T09:49:07.544Z",
+      "dischargedAt": null,
+      "daysStayed": 0,
+      "totalBedFee": 0,
+      "dischargeSummary": "",
+      "vitalsLogs": []
+    },
+    {
+      "id": "ADM_003",
+      "patientId": "BN_005",
+      "patientName": "Hoàng Mai Anh",
+      "patientPhone": "0977889900",
+      "appointmentId": null,
+      "doctorName": "Lê Hoàng Long",
+      "departmentId": "DEPT_NOI",
+      "departmentName": "Phòng lưu bệnh nội",
+      "bedId": "BED_201B",
+      "bedCode": "G-201B",
+      "room": "Phòng 201",
+      "bedType": "Giường thường",
+      "dailyPrice": 300000,
+      "diagnosis": "hello",
+      "admissionNote": "123",
+      "status": "Discharged",
+      "admittedAt": "2026-12-06T13:26:03.878Z",
+      "dischargedAt": "2026-12-06T13:26:48.303Z",
+      "daysStayed": 1,
+      "totalBedFee": 300000,
+      "dischargeSummary": "Tình trạng ổn định, đủ điều kiện xuất viện.",
+      "vitalsLogs": [
+        {
+          "id": "VIT_001",
+          "bloodPressure": "12",
+          "heartRate": 12,
+          "temperature": 12,
+          "spo2": 12,
+          "note": "123",
+          "recordedBy": "admin",
+          "recordedAt": "2026-12-06T13:26:43.603Z"
+        }
+      ],
+      "dischargedBy": "admin"
     }
   ],
   "invoices": [
     {
-      "id": "INV_2610_001",
-      "appointmentId": "1",
+      "id": "INV_2612_001",
+      "appointmentId": "LH_261202_001",
       "patientId": "BN_001",
       "patientName": "Nguyễn Văn An",
       "consultationFee": 200000,
-      "medicineFee": 80000,
-      "totalAmount": 280000,
+      "labFee": 150000,
+      "labItems": [
+        {
+          "id": "LAB_261202_001",
+          "serviceName": "Siêu âm ổ bụng tổng quát",
+          "category": "Chẩn đoán hình ảnh",
+          "price": 150000,
+          "status": "Completed"
+        }
+      ],
+      "bedFee": 0,
+      "bedItems": [],
+      "medicineFee": 76000,
+      "subTotal": 426000,
+      "bhytRate": 80,
+      "bhytDiscount": 340800,
+      "totalAmount": 85200,
       "status": "Paid",
-      "paymentMethod": "Tiền mặt",
-      "createdAt": "2026-10-20T09:15:00.000Z",
-      "cashierName": "Lễ tân 01"
+      "paymentMethod": "Chuyển khoản",
+      "cashierName": "Nguyễn Thị Lan",
+      "createdAt": "2026-12-02T09:20:00.000Z"
     },
     {
-      "id": "INV_147522",
-      "appointmentId": "4",
-      "patientId": "BN_004",
-      "patientName": "Phạm Văn Dũng",
+      "id": "INV_2612_002",
+      "appointmentId": "LH_261203_001",
+      "patientId": "BN_002",
+      "patientName": "Lê Thị Bình",
       "consultationFee": 200000,
-      "medicineFee": 11500,
-      "totalAmount": 211500,
+      "labFee": 0,
+      "labItems": [],
+      "bedFee": 300000,
+      "bedItems": [
+        {
+          "id": "ADM_261203_001",
+          "bedCode": "G-201A",
+          "room": "Phòng 201",
+          "departmentName": "Phòng Lưu bệnh Nội",
+          "dailyPrice": 300000,
+          "daysStayed": 1,
+          "totalFee": 300000,
+          "status": "Discharged"
+        }
+      ],
+      "medicineFee": 105000,
+      "subTotal": 605000,
+      "bhytRate": 0,
+      "bhytDiscount": 0,
+      "totalAmount": 605000,
       "status": "Paid",
       "paymentMethod": "Tiền mặt",
-      "cashierName": "Admin",
-      "createdAt": "2026-10-25T11:02:27.522Z"
+      "cashierName": "Nguyễn Thị Lan",
+      "createdAt": "2026-12-03T10:15:00.000Z"
     },
     {
-      "id": "INV_245995",
-      "appointmentId": "LH_261030_001",
+      "id": "INV_2612_003",
+      "appointmentId": "LH_261204_001",
+      "patientId": "BN_003",
+      "patientName": "Trần Minh Châu",
+      "consultationFee": 200000,
+      "labFee": 0,
+      "labItems": [],
+      "bedFee": 0,
+      "bedItems": [],
+      "medicineFee": 69000,
+      "subTotal": 269000,
+      "bhytRate": 80,
+      "bhytDiscount": 215200,
+      "totalAmount": 53800,
+      "status": "Paid",
+      "paymentMethod": "Chuyển khoản",
+      "cashierName": "Nguyễn Thị Lan",
+      "createdAt": "2026-12-04T14:45:00.000Z"
+    },
+    {
+      "id": "INV_693620",
+      "appointmentId": "LH_261205_001",
       "patientId": "BN_005",
       "patientName": "Hoàng Mai Anh",
       "consultationFee": 200000,
-      "medicineFee": 5000,
-      "totalAmount": 205000,
+      "labFee": 0,
+      "labItems": [],
+      "bedFee": 0,
+      "bedItems": [],
+      "medicineFee": 45000,
+      "subTotal": 245000,
+      "bhytRate": 95,
+      "bhytDiscount": 232750,
+      "totalAmount": 12250,
       "status": "Paid",
       "paymentMethod": "Tiền mặt",
-      "cashierName": "Admin",
-      "createdAt": "2026-10-26T16:14:05.995Z"
+      "cashierName": "Quản trị viên Hệ thống",
+      "createdAt": "2026-12-05T18:18:13.620Z"
+    },
+    {
+      "id": "INV_007653",
+      "appointmentId": "LH_261206_001",
+      "patientId": "BN_001",
+      "patientName": "Nguyễn Văn An",
+      "consultationFee": 200000,
+      "labFee": 120000,
+      "labItems": [
+        {
+          "id": "LAB_001",
+          "serviceName": "Tổng phân tích tế bào máu ngoại vi (CBC)",
+          "category": "Xét nghiệm máu",
+          "price": 120000,
+          "status": "Completed"
+        }
+      ],
+      "bedFee": 0,
+      "bedItems": [],
+      "medicineFee": 0,
+      "subTotal": 320000,
+      "bhytRate": 80,
+      "bhytDiscount": 256000,
+      "totalAmount": 64000,
+      "status": "Paid",
+      "paymentMethod": "Tiền mặt",
+      "cashierName": "Quản trị viên Hệ thống",
+      "createdAt": "2026-12-06T07:43:27.654Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": "DEPT_NOI",
+      "name": "Phòng lưu bệnh nội",
+      "floor": "Tầng 2"
+    },
+    {
+      "id": "DEPT_NGOAI",
+      "name": "Phòng Hậu thủ thuật",
+      "floor": "Tầng 3"
+    },
+    {
+      "id": "DEPT_ICU",
+      "name": "Phòng Cấp cứu & Theo dõi",
+      "floor": "Tầng 4"
+    }
+  ],
+  "beds": [
+    {
+      "id": "BED_201A",
+      "code": "G-201A",
+      "room": "Phòng 201",
+      "departmentId": "DEPT_NOI",
+      "type": "Giường thường",
+      "dailyPrice": 300000,
+      "status": "Occupied",
+      "currentAdmissionId": "ADM_002"
+    },
+    {
+      "id": "BED_201B",
+      "code": "G-201B",
+      "room": "Phòng 201",
+      "departmentId": "DEPT_NOI",
+      "type": "Giường thường",
+      "dailyPrice": 300000,
+      "status": "Available",
+      "currentAdmissionId": null
+    },
+    {
+      "id": "BED_202A",
+      "code": "G-202A",
+      "room": "Phòng 202",
+      "departmentId": "DEPT_NOI",
+      "type": "Giường dịch vụ",
+      "dailyPrice": 600000,
+      "status": "Available",
+      "currentAdmissionId": null
+    },
+    {
+      "id": "BED_202B",
+      "code": "G-202B",
+      "room": "Phòng 202",
+      "departmentId": "DEPT_NOI",
+      "type": "Giường dịch vụ",
+      "dailyPrice": 600000,
+      "status": "Available",
+      "currentAdmissionId": null
+    },
+    {
+      "id": "BED_301A",
+      "code": "G-301A",
+      "room": "Phòng 301",
+      "departmentId": "DEPT_NGOAI",
+      "type": "Giường thường",
+      "dailyPrice": 350000,
+      "status": "Available",
+      "currentAdmissionId": null
+    },
+    {
+      "id": "BED_301B",
+      "code": "G-301B",
+      "room": "Phòng 301",
+      "departmentId": "DEPT_NGOAI",
+      "type": "Giường thường",
+      "dailyPrice": 350000,
+      "status": "Available",
+      "currentAdmissionId": null
+    },
+    {
+      "id": "BED_302A",
+      "code": "G-302A",
+      "room": "Phòng 302",
+      "departmentId": "DEPT_NGOAI",
+      "type": "Giường dịch vụ",
+      "dailyPrice": 650000,
+      "status": "Available",
+      "currentAdmissionId": null
+    },
+    {
+      "id": "BED_302B",
+      "code": "G-302B",
+      "room": "Phòng 302",
+      "departmentId": "DEPT_NGOAI",
+      "type": "Giường dịch vụ",
+      "dailyPrice": 650000,
+      "status": "Maintenance",
+      "currentAdmissionId": null
+    },
+    {
+      "id": "BED_401A",
+      "code": "ICU-01",
+      "room": "Phòng ICU 401",
+      "departmentId": "DEPT_ICU",
+      "type": "Hồi sức (ICU)",
+      "dailyPrice": 1200000,
+      "status": "Available",
+      "currentAdmissionId": null
+    },
+    {
+      "id": "BED_401B",
+      "code": "ICU-02",
+      "room": "Phòng ICU 401",
+      "departmentId": "DEPT_ICU",
+      "type": "Hồi sức (ICU)",
+      "dailyPrice": 1200000,
+      "status": "Available",
+      "currentAdmissionId": null
     }
   ]
 }
