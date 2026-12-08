@@ -33,10 +33,57 @@
 }
 
 /* Reset một số margin/padding cơ bản */
-html, body, #root {
+html,
+body,
+#root {
   height: 100%;
   margin: 0;
   padding: 0;
   background-color: #f3f4f6; /* Màu nền xám nhạt cho toàn app */
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  /* Ẩn hoàn toàn #root và toast khi Modal in đang mở */
+  body:has(.invoice-print-portal) > *:not(.invoice-print-portal) {
+    display: none !important;
+  }
+
+  /* Gỡ fixed, backdrop-blur và nền mờ của Portal */
+  .invoice-print-portal {
+    position: static !important;
+    inset: auto !important;
+    display: block !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Mở rộng khung biên lai toàn trang, không cắt cuộn */
+  #printable-invoice {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
 }
